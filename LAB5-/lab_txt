@@ -1,0 +1,20 @@
+Hello world
+This is a sample text file for word counting
+It contains multiple lines of varying lengths
+We will use this file to practice programming
+The goal is to count all the words in this file
+Each line may have a different number of words
+Some lines might be short
+While others could be quite long and contain many words
+This file has been created to challenge students
+They will need to read the file and process its contents
+Counting words requires splitting lines into individual words
+Punctuation and capitalization may need to be considered
+Empty lines should be handled correctly
+The total word count should be accurate
+Programming skills will be put to the test
+File handling is an important concept in programming
+This exercise combines file I/O and string manipulation
+Students will learn how to work with external data
+The complexity of the task can be adjusted as needed
+Good luck to all the students attempting this challenge!
